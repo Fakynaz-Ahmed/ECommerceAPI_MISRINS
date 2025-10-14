@@ -1,0 +1,62 @@
+[
+  {
+    "Name": "Wireless Bluetooth Headphones",
+    "Description": "Noise-cancelling over-ear headphones with deep bass and up to 20 hours of playtime. Compatible with all Bluetooth-enabled devices.",
+    "Price": 1200,
+    "Stock": 25
+  },
+  {
+    "Name": "Smart Fitness Watch",
+    "Description": "Water-resistant fitness tracker with heart rate monitor, step counter, and sleep tracking. Works with Android and iOS.",
+    "Price": 950,
+    "Stock": 15
+  },
+  {
+    "Name": "Cotton Crew Neck T-Shirt",
+    "Description": "Classic unisex cotton T-shirt made from 100% organic material. Available in multiple colors and sizes.",
+    "Price": 250,
+    "Stock": 50
+  },
+  {
+    "Name": "Gaming Mechanical Keyboard",
+    "Description": "RGB backlit mechanical keyboard with blue switches, ideal for gaming and long typing sessions.",
+    "Price": 1750,
+    "Stock": 8
+  },
+  {
+    "Name": "Running Sneakers",
+    "Description": "Lightweight running shoes designed for comfort and breathability. Perfect for everyday wear or gym workouts.",
+    "Price": 1100,
+    "Stock": 20
+  },
+  {
+    "Name": "Ceramic Coffee Mug Set",
+    "Description": "Set of 4 high-quality ceramic mugs, microwave and dishwasher safe, with a modern matte finish.",
+    "Price": 320,
+    "Stock": 30
+  },
+  {
+    "Name": "Laptop Backpack",
+    "Description": "Durable water-resistant backpack with padded compartments for laptops up to 15.6 inches. Includes USB charging port.",
+    "Price": 780,
+    "Stock": 18
+  },
+  {
+    "Name": "Stainless Steel Water Bottle",
+    "Description": "Insulated reusable bottle that keeps drinks cold for 24 hours or hot for 12. Eco-friendly and BPA-free.",
+    "Price": 220,
+    "Stock": 40
+  },
+  {
+    "Name": "Wireless Mouse",
+    "Description": "Ergonomic wireless optical mouse with adjustable DPI and silent click technology for smooth navigation.",
+    "Price": 280,
+    "Stock": 35
+  },
+  {
+    "Name": "Home LED Desk Lamp",
+    "Description": "Adjustable LED desk lamp with touch controls, brightness levels, and color temperature settings.",
+    "Price": 600,
+    "Stock": 12
+  }
+]
